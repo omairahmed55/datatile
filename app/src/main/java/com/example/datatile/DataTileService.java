@@ -39,7 +39,7 @@ public class DataTileService extends TileService {
             tile.setState(Tile.STATE_INACTIVE);
         } else {
             tile.setLabel("Mobile: " + Formatter.formatShortFileSize(this, mobile));
-            tile.setSubtitle("Wi-Fi: " + Formatter.formatShortFileSize(this, wifi));
+            tile.setSubtitle("Wi-Fi\u2002\u2002: " + Formatter.formatShortFileSize(this, wifi));
             tile.setState(Tile.STATE_ACTIVE);
         }
         tile.updateTile();
